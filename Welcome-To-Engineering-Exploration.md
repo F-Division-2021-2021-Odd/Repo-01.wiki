@@ -1,6 +1,5 @@
-![robot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO6JY9wABpxYcbH2eJWQFhxW1QWobW1nQByQ&usqp=CAU)
+![robot](https://github.com/F-Division-2021-2021-Odd/Repo-01/blob/main/demo.jpg?raw=true)
 
 
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO6JY9wABpxYcbH2eJWQFhxW1QWobW1nQByQ&usqp=CAU
 
 
