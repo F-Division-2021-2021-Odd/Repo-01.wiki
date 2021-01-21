@@ -18,6 +18,8 @@ QUESTIONS AND ANSWERS##
 | 10 | How do you want to control the Machine ? | Machine should be Wireless | Objective | 
 | 11 | How do you want to operate the Machine ? | Machine should be Screen Operated | Objective |
 | 12 | For how many hours should the Machine run continuously ? | For 3 hours |  constraint | 
-| 13 | Who is going to operate the machine ? |  18 years and above | Objective
+| 13 | Who is going to operate the machine ? |  18 years and above | Objective.|
+
+  
 
  
