@@ -2,4 +2,22 @@
 
     Automatic dispensing machines have their own importance in this pandemic era. JG industry is involved in manufacturing such automatic  dispensing  machines. The company has received an order from a garage looking for dispensing machine that can dispense items like nuts .Garage is looking for a automated solution .
 
-       
+QUESTIONS AND ANSWERS## 
+   
+|SL.NO| QUESTIONS | ANSWERS | OBJECTIVE/ FUNCTION / CONSTRAINTS / |
+|-----| --------- | ------- | ----------------------------------- |
+| 1 | What type of dispensing machine do you want ?| Nuts Dispensing Machine | objective |
+| 2   | Machine should be fixed or portable ? | The Machine should be portable | Objective |
+| 3 |  What should be the maximum weight of Machine? | 2 or less than 2kgs | Constraint |
+| 4 |  What should be the Size of the Machine ? | Dimensions : 1.5ft *1.5ft * 1.5ft | Constraint |
+| 5 |  What is the time limit to dispense nuts ? | 30 seconds | Constraint |    
+| 6    | How many nuts should be dispensed in 1 hour ? |  15 Nuts | Constraint |
+| 7 | What should be the size of the nuts ? | 
+| 8 |  Should the Machine be user friendly ? | Yes | Objective | 
+| 9 | How much Machine can cost ? | Try to make it within Rs 5000 | Constraint | 
+| 10 | How do you want to control the Machine ? | Machine should be Wireless | Objective | 
+| 11 | How do you want to operate the Machine ? | Machine should be Screen Operated | Objective |
+| 12 | For how many hours should the Machine run continuously ? | For 3 hours |  constraint | 
+| 13 | Who is going to operate the machine ? |  18 years and above | Objective
+
+ 
