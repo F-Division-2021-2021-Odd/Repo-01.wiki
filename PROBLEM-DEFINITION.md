@@ -26,3 +26,14 @@
 | 1 | Weight of the Machine | It should be easy to carry and transportable | 
 | 2 | Number of operations | The machine should work fine for at least 10 to 12 attempts |
 | 3 | Cost | Machine should be built with minimum budget | 
+
+### 1.3 Identifying Client's Objectives 
+Step 1 : Prepare a list of design objectives 
+| SL.NO |   OBJECTIVES | 
+| ----- |   ---------  |
+| 1 | Nuts Dispensing Machine | 
+| 2 | The Machine should be Portable | 
+| 3 | Machine should be user friendly | 
+| 4 | Machine should be wireless | 
+| 5 | Machine should be screen operated |
+| 6 | Machine is going to be used by age 18 years and above
