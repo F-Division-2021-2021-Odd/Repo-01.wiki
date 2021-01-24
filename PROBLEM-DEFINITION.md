@@ -23,4 +23,6 @@
 # 1.2 Basic Survey and Requirements 
 | SL.NO | OBSERVATIONS FROM SURVEY | REQUIREMNENTS | 
 | ----- | ------------------------ | ------------- |
- 
+| 1 | Weight of the Machine | It should be easy to carry and transportable | 
+| 2 | Number of operations | The machine should work fine for at least 10 to 12 attempts |
+| 3 | Cost | Machine should be built with minimum budget | 
