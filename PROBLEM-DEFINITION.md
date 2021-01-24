@@ -12,7 +12,7 @@
 | 4 |  What should be the Size of the Machine ? | Dimensions : 1.5ft *1.5ft * 1.5ft | Constraint |
 | 5 |  What is the time limit to dispense nuts ? | 30 seconds | Constraint |    
 | 6    | How many nuts should be dispensed in 1 hour ? |  15 Nuts | Constraint |
-| 7 | What should be the size of the nuts ? | 10mm ,12mm or 14mm |
+| 7 | What should be the size of the nuts ? | 10mm ,12mm or 14mm |constraint|
 | 8 |  Should the Machine be user friendly ? | Yes | Objective | 
 | 9 | How much Machine can cost ? | Try to make it within Rs 5000 | Constraint | 
 | 10 | How do you want to control the Machine ? | Machine should be Wireless | Objective | 
