@@ -2,7 +2,7 @@
 
     Automatic dispensing machines have their own importance in this pandemic era. JG industry is involved in manufacturing such automatic  dispensing  machines. The company has received an order from a garage looking for dispensing machine that can dispense items like nuts .Garage is looking for a automated solution .
 
-QUESTIONS AND ANSWERS## 
+1.1 QUESTIONS AND ANSWERS## 
    
 |SL.NO| QUESTIONS | ANSWERS | OBJECTIVE/ FUNCTION / CONSTRAINTS / |
 |-----| --------- | ------- | ----------------------------------- |
@@ -18,8 +18,9 @@ QUESTIONS AND ANSWERS##
 | 10 | How do you want to control the Machine ? | Machine should be Wireless | Objective | 
 | 11 | How do you want to operate the Machine ? | Machine should be Screen Operated | Objective |
 | 12 | For how many hours should the Machine run continuously ? | For 3 hours |  constraint | 
-| 13 | Who is going to operate the machine ? |  18 years and above | Objective.|
+| 13 | Who is  to going operate the machine ? |  18 years and above | Objective.|
 
-  
-
+# 1.2 Basic Survey and Requirements 
+| SL.NO | OBSERVATIONS FROM SURVEY | REQUIREMNENTS | 
+| ----- | ------------------------ | ------------- |
  
