@@ -53,6 +53,8 @@ step 1; Prepare a list of design constraint
 | 6 | Cost of the Machine should be within 5000. |
 | 7 | The Machine should work for 3 hours continuously.|
 
+### 1.6 Problem Definition Version
+
 
 
 
