@@ -39,4 +39,32 @@ Step 1 : Prepare a list of design objectives
 | 6 | Machine is going to be used by age 18 years and above | 
 
 ### ###1.4 Problem Definition Version 
- Design a Nuts Dispensing Machine .The Machine should be Portable and wireless.The should be screen operated and the Machine is going to be used by age 18 years and above
+ Design a Nuts Dispensing Machine .The Machine should be Portable and wireless.The should be screen operated and the Machine is going to be used by age 18 years and above .
+
+### 1.5 Identifying Client's Constraints 
+step 1; Prepare a list of design constraint 
+| SL.NO |  CONSTRAINT |
+| ----- |  ---------- |
+| 1 | The weight of Machine should be 2 or less than 2kgs .|
+| 2 | Dimensions : 1.5*1.5*1.5 | 
+| 3 | The time limit to dispense nuts is 30 seconds |
+| 4 | 15 Nuts should be dispensed in an hour |
+| 5 | The size of the nuts is 10mm,12mm and 14mm. |
+| 6 | Cost of the Machine should be within 5000. |
+| 7 | The Machine should work for 3 hours continuously.|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
