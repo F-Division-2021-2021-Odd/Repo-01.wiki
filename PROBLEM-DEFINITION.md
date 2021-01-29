@@ -38,3 +38,5 @@ Step 1 : Prepare a list of design objectives
 | 5 | Machine should be screen operated |
 | 6 | Machine is going to be used by age 18 years and above | 
 
+### ###1.4 Problem Definition Version 
+ Design a Nuts Dispensing Machine .The Machine should be Portable and wireless.The should be screen operated and the Machine is going to be used by age 18 years and above
