@@ -19,7 +19,7 @@
 | 11 | How do you want to operate the Machine ? | Machine should be Screen Operated | Objective |
 | 12 | For how many hours should the Machine run continuously ? | For 3 hours |  Constraint | 
 | 13 | Who is  to going operate the machine ? |  18 years and above | Objective.|
-| 14 | Should machine be in a fixed place or it should be portable | Function |
+| 14 | Should machine be in a fixed place or it should be portable | Portable  | Function |
 
 # 1.2 Basic Survey and Requirements 
 | SL.NO | OBSERVATIONS FROM SURVEY | REQUIREMENTS | 
