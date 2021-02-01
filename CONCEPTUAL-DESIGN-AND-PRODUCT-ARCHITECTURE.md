@@ -9,10 +9,9 @@ Table 1: List of all identified functions
 | 5 | Alert users when nuts are dispensing |
 
 ### 2.2 Function Tree
-                         
-                   
-    ![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-01/main/function%20tree.png) 
 
+
+https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-01/main/function%20tree.png
 
 
 
