@@ -12,13 +12,18 @@ Table 1: List of all identified functions
                          
                    
      
-![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-01/main/function%20tree.png)
+
+![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-01/main/function%20tree.png
 
 
 
 
 ### Functional Clustering
 
+
+
+
+![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-01/main/function%20clustering.png)
 
 
 
