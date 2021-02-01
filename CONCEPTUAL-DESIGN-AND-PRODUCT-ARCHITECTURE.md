@@ -24,7 +24,7 @@ Table 1: List of all identified functions
 
 
 
-###Sub system identified
+###Subsystem Identified
 
 
 |1|Nut handling unit
