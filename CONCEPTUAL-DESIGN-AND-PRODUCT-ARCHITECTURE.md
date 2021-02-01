@@ -37,8 +37,9 @@ Table 1: List of all identified functions
 
 |SL.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|--------|------|------|------|------|
-|1| <img src="https://5.imimg.com/data5/WA/GS/MY-5726208/delta-plc-repair-service-500x500.jpg" width="100">|
-
+|1| Sensing nuts |<img src="https://5.imimg.com/data5/WA/GS/MY-5726208/delta-plc-repair-service-500x500.jpg" width="100">|
+|2| Nuts movement| <img src="https://5.imimg.com/data5/FU/SB/PV/SELLER-55304290/conveyor-belt-system-500x500.jpg" width="100">|
+                   <img src="
 
 
 
