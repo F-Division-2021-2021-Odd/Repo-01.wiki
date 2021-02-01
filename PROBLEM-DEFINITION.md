@@ -55,7 +55,7 @@ step 1; Prepare a list of design constraint
 | 7 | The Machine should work for 3 hours continuously.|
 
 ### 1.6 Problem Definition Version
-
+The weight of the machine should be 2 or less than 2kgs.
 
 
 
