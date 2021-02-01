@@ -15,7 +15,7 @@ Table 1: List of all identified functions
 
 
 
-### Functional Clustering
+### 2.3 Functional Clustering
 
 
 
@@ -24,7 +24,7 @@ Table 1: List of all identified functions
 
 
 
-### Subsystem Identified
+### 2.4 Subsystem Identified
 
 
 1. Nut handling unit
