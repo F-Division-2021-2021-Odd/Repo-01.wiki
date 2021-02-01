@@ -9,8 +9,8 @@ Table 1: List of all identified functions
 | 5 | Alert users when nuts are dispensing |
 
 ### 2.2 Function Tree
-                         NUTS DISPENSING MACHINE 
-                                   |
+                         
+                                 
      
-NUTS DISPENSING MACHINE 
+
      
