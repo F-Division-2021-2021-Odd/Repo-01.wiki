@@ -35,6 +35,10 @@ Table 1: List of all identified functions
 ### 2.5 Establishing Means- Morphological Chart
 
 
+|SL.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|-----|--------|------|------|------|------|
+|1| <img src="https://5.imimg.com/data5/WA/GS/MY-5726208/delta-plc-repair-service-500x500.jpg" width="100">|
+
 
 
 
