@@ -27,9 +27,9 @@ Table 1: List of all identified functions
 ### Subsystem Identified
 
 
-|1|Nut handling unit
-|2|Storage unit
-|3|Interface unit
+1. Nut handling unit
+2. Storage unit
+3. Interface unit
 
 
 
