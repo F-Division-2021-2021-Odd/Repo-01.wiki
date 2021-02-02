@@ -6,7 +6,7 @@
    
 |SL.NO| QUESTIONS | ANSWERS | OBJECTIVE/ FUNCTION / CONSTRAINTS / |
 |-----| --------- | ------- | ----------------------------------- |
-| 1 | What type of dispensing machine do you want ?| Nuts Dispensing Machine | objective |
+| 1 | What type of dispensing machine do you want ?| Nuts Dispensing Machine | objective/function |
 | 2   | Machine should be fixed or portable ? | The Machine should be portable | Function |
 | 3 |  What should be the maximum weight of Machine? | 2kgs | Constraint |
 | 4 |  What should be the Size of the Machine ? | Dimensions : 1.5ft *1.5ft * 1.5ft | Constraint |
@@ -18,7 +18,6 @@
 | 10 | How do you want to operate the Machine ? | Machine should be Screen Operated | Objective |
 | 11 | For how many hours should the Machine run continuously ? | For 3 hours |  Constraint | 
 | 12 | Who is  to going operate the machine ? |  18 years and above | Objective.|
-| 13 | What should the machine dispense? | Dispense nuts | Function | 
 
 # 1.2 Basic Survey and Requirements 
 | SL.NO | OBSERVATIONS FROM SURVEY | REQUIREMENTS | 
