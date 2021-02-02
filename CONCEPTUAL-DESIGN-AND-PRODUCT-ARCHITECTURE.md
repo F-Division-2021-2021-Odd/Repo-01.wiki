@@ -43,7 +43,7 @@ Table 1: List of all identified functions
 |4| Holding the dispensed nuts|![tray](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTyZmdGYtJFG-S7bn7m6Bs9B3yY1aWEXDVthXvtIxI8yP08fvj6bmhNi8AeGqaVzCLng2QsHve&usqp=CAc)|
 |5| Store the different size of the nuts|
 |6| When nut's are dispensing|
-|7| On/off sysstem|
+|7| On/off sysstem|![switch](https://images-na.ssl-images-amazon.com/images/I/41p0ptRXd2L._SX342_.jpg)|
 |8| Alert the user,when the nuts are dispensed|
                        
 
