@@ -44,16 +44,15 @@ Step 1 : Prepare a list of design objectives
 step 1; Prepare a list of design constraint 
 | SL.NO |  CONSTRAINT |
 | ----- |  ---------- |
-| 1 | The weight of Machine should be 2 or less than 2kgs .|
+| 1 | The weight of Machine should be 2kgs .|
 | 2 | Dimensions : 1.5*1.5*1.5 | 
-| 3 | The time limit to dispense nuts is 30 seconds |
-| 4 | 15 Nuts should be dispensed in an hour |
-| 5 | The size of the nuts is 10mm,12mm and 14mm. |
-| 6 | Cost of the Machine should be within 5000. |
-| 7 | The Machine should work for 3 hours continuously.|
+| 3 | The time limit to dispense required number of nuts is 30 seconds |
+| 4 | The size of the nuts is 10mm,12mm and 14mm. |
+| 5 | Cost of the Machine should be within 5000/-. |
+| 6 | The Machine should work for 3 hours continuously.|
 
 ### 1.6 Problem Definition Version
-The weight of the machine should be 2 or less than 2kgs.
+The weight of the machine should be 2kgs.
 
 
 
