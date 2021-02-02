@@ -8,18 +8,16 @@
 |-----| --------- | ------- | ----------------------------------- |
 | 1 | What type of dispensing machine do you want ?| Nuts Dispensing Machine | objective |
 | 2   | Machine should be fixed or portable ? | The Machine should be portable | Objective |
-| 3 |  What should be the maximum weight of Machine? | 2 or less than 2kgs | Constraint |
+| 3 |  What should be the maximum weight of Machine? | 2kgs | Constraint |
 | 4 |  What should be the Size of the Machine ? | Dimensions : 1.5ft *1.5ft * 1.5ft | Constraint |
-| 5 |  What is the time limit to dispense nuts ? | 30 seconds | Constraint |    
-| 6    | How many nuts should be dispensed in 1 hour ? |  15 Nuts | Constraint |
-| 7 | What should be the size of the nuts ? | 10mm ,12mm or 14mm |Constraint|
-| 8 |  Should the Machine be user friendly ? | Yes | Objective | 
-| 9 | How much Machine can cost ? | Try to make it within Rs 5000 | Constraint | 
-| 10 | How do you want to control the Machine ? | Machine should be Wireless | Objective | 
-| 11 | How do you want to operate the Machine ? | Machine should be Screen Operated | Objective |
-| 12 | For how many hours should the Machine run continuously ? | For 3 hours |  Constraint | 
-| 13 | Who is  to going operate the machine ? |  18 years and above | Objective.|
-| 14 | Should machine be in a fixed place or it should be portable | Portable  | Function |
+| 5 |  What is the time limit to dispense required number of nuts ? | 30 seconds | Constraint |    
+| 6 | What should be the size of the nuts ? | 10mm ,12mm or 14mm |Constraint|
+| 7 |  Should the Machine be user friendly ? | Yes | Objective | 
+| 8 | How much Machine can cost ? | Try to make it within 5000/- | Constraint | 
+| 9 | How do you want to control the Machine ? | Machine should be Wireless | Objective | 
+| 10 | How do you want to operate the Machine ? | Machine should be Screen Operated | Objective |
+| 11 | For how many hours should the Machine run continuously ? | For 3 hours |  Constraint | 
+| 12 | Who is  to going operate the machine ? |  18 years and above | Objective.|
 
 # 1.2 Basic Survey and Requirements 
 | SL.NO | OBSERVATIONS FROM SURVEY | REQUIREMENTS | 
