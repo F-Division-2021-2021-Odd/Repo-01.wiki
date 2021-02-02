@@ -45,6 +45,18 @@ Table 1: List of all identified functions
 |6| When nut's are dispensing|(![speaker](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKlQZdjr3olWr4LKVlMB4ck-SQ8gOWmf7p6g&usqp=CAU)|
 |7| On/off sysstem|![switch](https://images-na.ssl-images-amazon.com/images/I/41p0ptRXd2L._SX342_.jpg)| <img src="https://5.imimg.com/data5/DB/OI/MK/SELLER-1634916/mini-2-pin-spst-on-off-switch-for-electronic-circuit-500x500.jpg" width="150">|
 |8| Alert the user,when the nuts are dispensed|![speaker](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKlQZdjr3olWr4LKVlMB4ck-SQ8gOWmf7p6g&usqp=CAU)| <img src="https://images-na.ssl-images-amazon.com/images/I/21eVi5BGyZL.jpg" width="150">|
+
+
+
+# 2.6  Concept Generation
+
+
+## 2.6.1 concept 2
+
+
+
+
+
                        
 
 
