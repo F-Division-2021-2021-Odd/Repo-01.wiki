@@ -1,8 +1,8 @@
-###   ###     NEED STATEMENT :
+# NEED STATEMENT :
 
     Automatic dispensing machines have their own importance in this pandemic era. JG industry is involved in manufacturing such automatic  dispensing  machines. The company has received an order from a garage looking for dispensing machine that can dispense items like nuts .Garage is looking for a automated solution .
 
-## ### 1.1 QUESTIONS AND ANSWERS## 
+# 1.1 QUESTIONS AND ANSWERS
    
 |SL.NO| QUESTIONS | ANSWERS | OBJECTIVE/ FUNCTION / CONSTRAINTS / |
 |-----| --------- | ------- | ----------------------------------- |
@@ -65,7 +65,7 @@ The machine should be nuts dispensing machine. It should be portable.
 
 
 ### 1.9 Problem definition version
-Design a Nuts Dispensing Machine .The Machine should be Portable and wireless. The should be screen operated and the Machine is going to be used by age 18 years and above. The weight of the machine should be 2kgs. The dimensions of the machine should be 1.5*1.5*1.5 and the time limit to dispense required number of nuts is within 30 seconds. The size of the nuts is 10mm,12mm and 14mm and the cost of the machine should be within 5000/-. The nuts dispensing machine should work for 3 hours continuously. The machine should be nuts dispensing machine. It should be portable.
+Design a Nuts Dispensing Machine .The Machine should be Portable and wireless. The should be screen operated and the Machine is going to be used by age 18 years and above. The weight of the machine should be 2kgs. The dimensions of the machine should be 1.5 * 1.5 * 1.5ft and the time limit to dispense required number of nuts is within 30 seconds. The size of the nuts is 10mm,12mm and 14mm and the cost of the machine should be within 5000/-. The nuts dispensing machine should work for 3 hours continuously. The machine should be nuts dispensing machine. It should be portable.
 
 
 
