@@ -37,7 +37,7 @@ Table 1: List of all identified functions
 
 |SL.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|--------|------|------|------|------|
-|1| Dispensing the nuts| |
+|1| Dispensing the nuts|https://www.google.com/aclk?sa=L&ai=DChcSEwj1zMWWlsvuAhX9wRYFHSDxAUcYABAmGgJ0bA&sig=AOD64_3OGjnzuEPgakV7HS-6VDEgzq3WOg&adurl&ctype=5&ved=2ahUKEwjdzreWlsvuAhXQi0sFHS9VA4sQuxd6BQgBENQC|
 |2| Take one at a time| |
 |3| Holding the nut's|
 |4| Holding the dispensed nuts|
