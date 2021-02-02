@@ -6,7 +6,7 @@
    
 |SL.NO| QUESTIONS | ANSWERS | OBJECTIVE/ FUNCTION / CONSTRAINTS / |
 |-----| --------- | ------- | ----------------------------------- |
-| 1 | What type of dispensing machine do you want ?| Nuts Dispensing Machine | objective/function |
+| 1 | What type of dispensing machine do you want ?| Nuts Dispensing Machine | Objective/Function |
 | 2   | Machine should be fixed or portable ? | The Machine should be portable | Function |
 | 3 |  What should be the maximum weight of Machine? | 2kgs | Constraint |
 | 4 |  What should be the Size of the Machine ? | Dimensions : 1.5ft *1.5ft * 1.5ft | Constraint |
