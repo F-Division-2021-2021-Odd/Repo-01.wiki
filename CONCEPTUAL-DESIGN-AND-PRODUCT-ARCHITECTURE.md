@@ -40,7 +40,7 @@ Table 1: List of all identified functions
 |1| Dispensing the nuts||
 |2| Take one at a time| |
 |3| Holding the nut's|
-|4| Holding the dispensed nuts|![try](https://www.google.com/aclk?sa=L&ai=DChcSEwj1zMWWlsvuAhX9wRYFHSDxAUcYABAmGgJ0bA&sig=AOD64_3OGjnzuEPgakV7HS-6VDEgzq3WOg&adurl&ctype=5&ved=2ahUKEwjdzreWlsvuAhXQi0sFHS9VA4sQuxd6BQgBENQC)|
+|4| Holding the dispensed nuts||
 |5| Store the different size of the nuts|
 |6| When nut's are dispensing|
 |7| On/off sysstem|
