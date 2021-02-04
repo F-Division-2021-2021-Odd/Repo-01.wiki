@@ -51,6 +51,12 @@ Table 1: List of all identified functions
 # 2.6  Concept Generation
 
 
+2.6.1 concept 1
+
+
+![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-01/main/IMG-20210204-WA0046.jpg)
+
+
 ## 2.6.1 concept 2
 
 
