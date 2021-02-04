@@ -37,7 +37,7 @@ Table 1: List of all identified functions
 
 |SL.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|--------|------|------|------|------|
-|1| Dispensing the nuts|![belt drive](https://d35xqr8rhd5eei.cloudfront.net/xmoto-pics-1508/670314-tr-belt-drives-ltd-8mm-2-in-primary-belt-144t.jpg)|<img src="https://5.imimg.com/data5/FU/SB/PV/SELLER-55304290/conveyor-belt-system-500x500.jpg" width="150">| ![](https://scontent.fmaa5-1.fna.fbcdn.net/v/t1.0-9/88138029_3304134833060565_361298580289355776_o.jpg?_nc_cat=107&ccb=2&_nc_sid=8bfeb9&_nc_ohc=gSWsgjdd0b0AX9QBn9J&_nc_ht=scontent.fmaa5-1.fna&oh=23ccd03f8a9214b90cce41222be97ce9&oe=604030F2)
+|1| Dispensing the nuts|![belt drive](https://d35xqr8rhd5eei.cloudfront.net/xmoto-pics-1508/670314-tr-belt-drives-ltd-8mm-2-in-primary-belt-144t.jpg)|<img src="https://5.imimg.com/data5/FU/SB/PV/SELLER-55304290/conveyor-belt-system-500x500.jpg" width="150">| ![](https://scontent.fmaa5-1.fna.fbcdn.net/v/t1.0-9/88138029_3304134833060565_361298580289355776_o.jpg?_nc_cat=107&ccb=2&_nc_sid=8bfeb9&_nc_ohc=gSWsgjdd0b0AX9QBn9J&_nc_ht=scontent.fmaa5-1.fna&oh=23ccd03f8a9214b90cce41222be97ce9&oe=604030F2)|![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.assemblymag.com%2Farticles%2F92262-feeding-nuts-and-unconventional-fasteners&psig=AOvVaw3AsZ3OMmeXXY-Ym1ASf0p5&ust=1612537179804000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCID3n_S_0O4CFQAAAAAdAAAAABAD)
 |2| Take one at a time| 
 |3| Holding the nut's|
 |4| Holding the dispensed nuts|![tray](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTyZmdGYtJFG-S7bn7m6Bs9B3yY1aWEXDVthXvtIxI8yP08fvj6bmhNi8AeGqaVzCLng2QsHve&usqp=CAc)| <img src="https://cdnimg.webstaurantstore.com/images/products/large/169514/1942869.jpg" width="150">|
