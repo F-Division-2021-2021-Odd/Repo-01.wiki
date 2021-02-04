@@ -45,7 +45,7 @@ step 1; Prepare a list of design constraint
 | SL.NO |  CONSTRAINT |
 | ----- |  ---------- |
 | 1 | The weight of Machine should be 2kgs .|
-| 2 | Dimensions : 1.5*1.5*1.5 | 
+| 2 | Dimensions : 1.5 * 1.5 * 1.5 | 
 | 3 | The time limit to dispense required number of nuts is 30 seconds |
 | 4 | The size of the nuts is 10mm,12mm and 14mm. |
 | 5 | Cost of the Machine should be within 5000/-. |
