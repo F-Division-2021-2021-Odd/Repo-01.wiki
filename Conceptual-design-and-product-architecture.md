@@ -44,7 +44,7 @@ Table 1: List of all identified functions
 |5| Store the different size of the nuts|![plates](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa93psldVtfZBhaF7hiqsoLMz4YOiFqn-Jwg&usqp=CAU)| <img src="https://www.bobmarriottsflyfishingstore.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/1-3-utility-box-3-compartments-25662_1.jpg" width="150">|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREu5x7dWW4ELdzXH5rsiFSlT47NJaOEHKmXg&usqp=CAU)
 |6| When nut's are dispensing|![buzzer](https://images-na.ssl-images-amazon.com/images/I/21eVi5BGyZL.jpg)|
 |7| On/off system|![switch](https://images-na.ssl-images-amazon.com/images/I/41p0ptRXd2L._SX342_.jpg)| <img src="https://5.imimg.com/data5/DB/OI/MK/SELLER-1634916/mini-2-pin-spst-on-off-switch-for-electronic-circuit-500x500.jpg" width="200">|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXljhzUWUJkWrhQj6aMOE9y-wpP-rT8Yc5xQ&usqp=CAU)
-|8| Alert the user,when the nuts are dispensed|![speaker](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKlQZdjr3olWr4LKVlMB4ck-SQ8gOWmf7p6g&usqp=CAU)| <img src="https://images-na.ssl-images-amazon.com/images/I/21eVi5BGyZL.jpg" width="200">|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIEIdpDeZRCBg6IlCIvUZFmRsRwpKSKDL3qw&usqp=CAU)
+|8| Alert the user,when the nuts are dispensed|![speaker](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKlQZdjr3olWr4LKVlMB4ck-SQ8gOWmf7p6g&usqp=CAU)| <img src="https://images-na.ssl-images-amazon.com/images/I/21eVi5BGyZL.jpg" width="200">|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIEIdpDeZRCBg6IlCIvUZFmRsRwpKSKDL3qw&usqp=CAU)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwM_KX3GZiS11-Bpr9A_e-VnRZKyWaJbRhCA&usqp=CAU)
 
 
 
