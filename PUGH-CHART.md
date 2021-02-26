@@ -10,11 +10,11 @@
 
  | OBJECTIVE   | WEIGHTAGE | DESIGN IDEA-1 | DESIGN IDEA-2 | DESIGN IDEA-3 | DESIGN IDEA-4 |
  |-------------| --------- | ------------- | ------------- | ------------- | ------------- |
- | Safety      | |  |  |  | |  
- | Ease of use |  |  |  |  |  |
- |portability  | | | | | |
- | Use of standard parts| | | | | |
- |    cost     | | | | | |
+ | Safety      |8 |  |  |  | |  
+ | Ease of use |8 |  |  |  |  |
+ |portability  |6 | | | | |
+ | Use of standard parts|6 | | | | |
+ |    cost     |4| | | | |
  | +Score      | | | | | |
  | -Score      | | | | | |
  | Total       | | | | | |
