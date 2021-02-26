@@ -1,11 +1,11 @@
 # Weightage of Objectives:
 |SL.NO.|OBJECTIVES|WEIGHTAGES|
 |------|----------|----------|
-|1|Portability|--------------|
-|2|Safety|-------------------|
-|3|Ease of use|--------------|
-|4|Use of standard parts|----------------|
-|5|cost|------------|
+|1|Portability|8|
+|2|Safety|8|
+|3|Ease of use|8|
+|4|Use of standard parts|6|
+|5|cost|4|
 # PUGH CHART
 
  | OBJECTIVE   | WEIGHTAGE | DESIGN IDEA-1 | DESIGN IDEA-2 | DESIGN IDEA-3 | DESIGN IDEA-4 |
