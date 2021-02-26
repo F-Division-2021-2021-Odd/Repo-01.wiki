@@ -12,11 +12,11 @@
  |-------------| --------- | ------------- | ------------- | ------------- | ------------- |
  | Safety      | |  |  |  | |  
  | Ease of use |  |  |  |  |  |
- | use of standard parts   | | | | | |
- | Portability | | | | | |
-|    cost     | | | | | |
- | -Score      | | | | | |
+ |portability  | | | | | |
+ | Use of standard parts| | | | | |
+ |    cost     | | | | | |
  | +Score      | | | | | |
+ | -Score      | | | | | |
  | Total       | | | | | |
 
 JUSTIFICATION
