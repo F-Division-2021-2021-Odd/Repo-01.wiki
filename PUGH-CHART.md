@@ -27,16 +27,19 @@ JUSTIFICATION
 | |Probality| | | |
 | |Use of standard part| || | |
 | |Cost| | | |
+| | | | | |
 |2|Safety| | |
 | |Ease of use  | | | |
 | |Portability| | |                        
 | |Use of standard parts| |
 | |cost| |
+| | | | | |
 |3|Safety| |
 | |Ease of use| |
 | |Portability| |
 | |Use of standard parts| |
 | |cost| |
+| | | | | |
 |4|Safety| |
 | |Ease of use| |
 | |Portability| |
