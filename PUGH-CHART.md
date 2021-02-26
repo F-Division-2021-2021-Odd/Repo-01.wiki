@@ -22,26 +22,26 @@
 JUSTIFICATION
 |Design Idea No.|Objective|Score given|Justification|
 |-------------- |---------|---------- |-------------| 
-|1|Safety| | |
+| |Safety| | |
 | | Ease of use | | | |
-| |Probality| | | |
+|1|Probality| | | |
 | |Use of standard part| || | |
 | |Cost| | | |
 | | | | | |
-|2|Safety| | |
+| |Safety| | |
 | |Ease of use  | | | |
-| |Portability| | |                        
+|2|Portability| | |                        
 | |Use of standard parts| |
 | |cost| |
 | | | | | |
-|3|Safety| |
+| |Safety| |
 | |Ease of use| |
-| |Portability| |
+|3|Portability| |
 | |Use of standard parts| |
 | |cost| |
 | | | | | |
-|4|Safety| |
+| |Safety| |
 | |Ease of use| |
-| |Portability| |
+|4|Portability| |
 | |Use of standard parts| |
 | |cost| |
