@@ -4,7 +4,7 @@
 |1|Portability|--------------|
 |2|Safety|-------------------|
 |3|Ease of use|--------------|
-|4|Automatic|----------------|
+|4|Use of standard parts|----------------|
 |5|cost|------------|
 # PUGH CHART
 
@@ -23,4 +23,6 @@ JUSTIFICATION
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
 |1|Safety|----------------------------|-------------|
-|2|                           
+|2| Ease of use |--------|-----------|------------|
+|3|
+                        
