@@ -23,7 +23,7 @@
 
 
 
-![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-01/main/IMG20210202232756.jpg)
+![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-01/main/IMG20210226233932.jpg)
 
 
 ## 2.6.1 concept 3
