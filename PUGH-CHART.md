@@ -5,7 +5,7 @@
 |2|Safety|-------------------|
 |3|Ease of use|--------------|
 |4|Automatic|----------------|
-
+|5|cost|------------|
 # PUGH CHART
 
  | OBJECTIVE   | WEIGHTAGE | DESIGN IDEA-1 | DESIGN IDEA-2 | DESIGN IDEA-3 | DESIGN IDEA-4 |
