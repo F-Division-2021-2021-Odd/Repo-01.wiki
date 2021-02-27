@@ -34,14 +34,14 @@ JUSTIFICATION
 | |Use of standard parts| 6| The machine consist of crank and shaft mechanism, IR sensor, DC motor |   
 | |cost|6| It will be around 3000-4000rs|
 | | | | | |
-| |Safety|8|
-| |Ease of use|8|
-|3|Portability|7|
-| |Use of standard parts|6|
-| |cost|6|
+| |Safety|8|The user will not be effected from the machine|
+| |Ease of use|8|The user should just hold the tray infront of output|
+|3|Portability|5|The user should lift the machine|
+| |Use of standard parts|6|The machine consist of DC motor, Iron plates, steel stands, funnel|
+| |cost|6|It will be around 3000rs|
 | | | | | |
-| |Safety|8|
-| |Ease of use|8|
-|4|Portability|7|
-| |Use of standard parts|6|
-| |cost|6|
+| |Safety|8|There is safe use of machine|
+| |Ease of use|8|User should just collect the nuts from free space|
+|4|Portability|7|user must lift it| 
+| |Use of standard parts|6|The machine consist of coveyer belt, DC motor, Battery, steel rods|
+| |cost|6|It is around 4000-5000rs
