@@ -10,14 +10,14 @@
 
  | OBJECTIVE   | WEIGHTAGE | DESIGN IDEA-1 | DESIGN IDEA-2 | DESIGN IDEA-3 | DESIGN IDEA-4 |
  |-------------| --------- | ------------- | ------------- | ------------- | ------------- |
- | Safety      |8 |datum | ++|  | |  
- | Ease of use |8 |datum | ++|  |  |
- |portability  |7|datum|+ | | |
- | Use of standard parts|6|datum|+| | |
- |    cost     |6|datum |++| | |
- | +Score      | |0 |52 | | |
- | -Score      | |0| | | |
- | Total       | |0| | | |
+ | Safety      |8|datum | ++|+  |+ |  
+ | Ease of use |8|datum | ++|-  | - |
+ |portability  |7|datum|+ |--| +|
+ | Use of standard parts|6|datum|+|+ |+ |
+ |    cost     |6|datum |++|+ |+ |
+ | +Score      | |0 |57 | |19 |
+ | -Score      | |0| |-2 | |
+ | Total       | |0|57|-2 |19 |
 
 JUSTIFICATION
 |Design Idea No.|Objective|Score given|Justification|
@@ -34,14 +34,14 @@ JUSTIFICATION
 | |Use of standard parts| 6| The machine consist of crank and shaft mechanism, IR sensor, DC motor |   
 | |cost|6| It will be around 3000-4000rs|
 | | | | | |
-| |Safety| |
-| |Ease of use| |
-|3|Portability| |
-| |Use of standard parts| |
-| |cost| |
+| |Safety|8|
+| |Ease of use|8|
+|3|Portability|7|
+| |Use of standard parts|6|
+| |cost|6|
 | | | | | |
-| |Safety| |
-| |Ease of use| |
-|4|Portability| |
-| |Use of standard parts| |
-| |cost| |
+| |Safety|8|
+| |Ease of use|8|
+|4|Portability|7|
+| |Use of standard parts|6|
+| |cost|6|
