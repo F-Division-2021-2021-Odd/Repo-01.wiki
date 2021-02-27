@@ -58,14 +58,14 @@ The weight of the machine should be 2kgs. The dimensions of the machine should b
 |SL.NO.| Functions | 
 |------|-----------|
 |1| The nuts dispensing machine|
-|2| Machine should be portable|
+
 
 ### 1.8 Problem Definition Version 
 The machine should be nuts dispensing machine. It should be portable.
 
 
 ### 1.9 Problem definition version
-Design an automatic items dispensing machine which is portable and wireless. The machine should be screen operated and is going to be used by age 18 years and above. The weight of the machine should not exceed 2kgs. The machine should be 15ft (1.5 * 1.5 * 1.5ft) and the time limit to dispense required number of nuts is within 30 seconds. The size of the nuts is 10mm and the cost of the machine should be within 5000/-. It should work for 3 hours continuously. 
+Design an automatic items dispensing machine which is portable and wireless. The machine should be screen operated and is going to be used by age 18 years and above. The weight of the machine should not exceed 2kgs. The machine should be (1.5 * 1.5 * 1.5ft) and the time limit to dispense required number of nuts is within 30 seconds. The size of the nuts is 10mm and the cost of the machine should be within 5000/-. It should work for 3 hours continuously. 
 
 
 
