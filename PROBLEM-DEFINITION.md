@@ -52,7 +52,7 @@ step 1; Prepare a list of design constraint
 | 6 | The Machine should work for 3 hours continuously.|
 
 ### 1.6 Problem Definition Version
-The weight of the machine should be 2kgs. The dimensions of the machine should be 1.5*1.5*1.5 and the time limit to dispense required number of nuts is within 30 seconds. The size of the nuts is 6mm and the cost of the machine should be within 5000/-. The nuts dispensing machine should work for 3 hours continuously.
+The weight of the machine should be 2kgs. The dimensions of the machine should be 1.5 *1.5 *1.5 and the time limit to dispense required number of nuts is within 30 seconds. The size of the nuts is 6mm and the cost of the machine should be within 5000/-. The nuts dispensing machine should work for 3 hours continuously.
 
 1.7 Identifying clients functions.
 |SL.NO.| Functions | 
