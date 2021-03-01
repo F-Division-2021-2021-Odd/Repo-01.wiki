@@ -19,7 +19,7 @@ Table 1: List of all identified functions
 
 
 
-![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-01/main/function%20clustering.png)
+![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-01/main/fc%206mm%20nuts.png)
 
 
 
