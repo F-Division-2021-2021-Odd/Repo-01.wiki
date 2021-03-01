@@ -61,7 +61,7 @@ The weight of the machine should be 2kgs. The dimensions of the machine should b
 
 
 ### 1.8 Problem Definition Version 
-The machine should be nuts dispensing machine. It should be portable.
+The machine should be nuts dispensing machine. 
 
 
 ### 1.9 Problem definition version
