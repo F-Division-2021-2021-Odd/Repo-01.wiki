@@ -22,11 +22,11 @@
 JUSTIFICATION
 |Design Idea No.|Objective|Score given|Justification|
 |-------------- |---------|---------- |-------------| 
-| |Safety|8 |There is no object which will harm the user, precaution has been taken care of |
-| | Ease of use |8 |If we turn on the switch nuts will be automatically dispense through conveyer belt | 
-|1|Probality|7 |It will move automatically by following the black line with the help of IR sensor | 
-| |Use of standard part|6 |conveyer belt, servo motor, buzzer, switch, DC motor  |
-| |Cost|9 | It will be around 2000-2500rs |
+| |Safety| Datum | 
+| | Ease of use |Datum | 
+|1|Portability|Datum |
+| |Use of standard part|Datum |  
+| |Cost|Datum |  
 | | | | | |
 | |Safety|8|There is no objects which will harm the user|
 | |Ease of use  |8 |Because IR sensor sense's the hand and will dispense the nut's | 
