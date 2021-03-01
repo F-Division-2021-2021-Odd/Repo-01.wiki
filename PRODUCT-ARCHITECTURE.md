@@ -10,7 +10,7 @@ Table 1: List of all identified functions
 
 ### 2.2 Function Tree
 
-![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-01/main/function%20tree.png)
+![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-01/main/6mm%20function%20tree.png)
 
 
 
