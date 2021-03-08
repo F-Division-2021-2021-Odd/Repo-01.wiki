@@ -4,7 +4,7 @@ Table 1: List of all identified functions
 | ----- | --------- |
 | 1 | Dispense nuts |
 | 2 | Store nuts |
-| 3 | Hold the nuts |
+| 3 | Hold the Nuts|
 | 4 | Indicate when nuts are dispensing |
 | 5 | Alert users when nuts are dispensed|
 
@@ -26,9 +26,9 @@ Table 1: List of all identified functions
 ### 2.4 Subsystem Identified
 
 
-1. Nut handling unit
-2. Storage unit
-3. Interface unit
+1. Nut handling Unit
+2. Storage Unit
+3. Interface Unit 
 
 
 
