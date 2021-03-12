@@ -1,0 +1,4 @@
+# DIFFERENT PARTS OF THE PROJECT
+
+
+## DC motor
